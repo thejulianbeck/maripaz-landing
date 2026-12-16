@@ -1,0 +1,22 @@
+{
+  "hosting": {
+    "site": "maripaz",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "README.md"
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(mp4|webp|jpg|woff2)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
+      }
+    ]
+  }
+}
