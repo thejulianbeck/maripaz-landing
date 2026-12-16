@@ -5,7 +5,9 @@
     "ignore": [
       "firebase.json",
       "**/.*",
-      "README.md"
+      "README.md",
+      "b/**",
+      "c/**"
     ],
     "headers": [
       {
