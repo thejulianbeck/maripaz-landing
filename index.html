@@ -62,14 +62,141 @@ footer{background:var(--green-d);color:#e3efe8;padding:32px 0 calc(32px + env(sa
 @media (min-width:860px){section{padding:80px 0}.hero-grid{grid-template-columns:1fr 1.1fr;gap:50px}.tiles{grid-template-columns:repeat(3,1fr)}.meet-grid{grid-template-columns:1fr 1.1fr;gap:56px}.book-grid{grid-template-columns:360px 1fr;gap:64px}.cover{width:340px}.why-grid{grid-template-columns:repeat(3,1fr)}}
 
 .pt-n svg{display:block}
+
+/* botones: arriba en móvil, abajo en pantallas grandes */
+.buy-slot-bottom{display:none}
+@media (min-width:860px){.buy-slot-top{display:none}.buy-slot-bottom{display:block}}
+.buy-slot{margin-top:20px}
+html.js:not(.geo-ready) .buy-slot{visibility:hidden}
+.buy-slot .buy{margin-top:0}
+.gift{font-weight:800}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+.foot nav{gap:4px 12px}
+/* país sin tienda con tapa blanda: Kindle primero */
+.buy.kd-first{grid-template-columns:1fr}
+.buy.kd-first .btn-2{order:-1;background:var(--red);color:#fff;box-shadow:0 5px 0 var(--red-d)}
+.buy.kd-first .btn-1{order:1;background:#fff;color:var(--green);box-shadow:0 5px 0 #bcd3c5;border:2px solid #bcd3c5;min-height:50px;font-size:.98rem}
+.buy.kd-first .btn-2:active{transform:translateY(4px);box-shadow:0 1px 0 var(--red-d)}
+.buy.kd-first.kindle-only .btn-1{display:none}
+.note.ship{margin-top:8px}
 </style>
 </head>
 <body>
+<script>document.documentElement.className+=" js"</script>
+<noscript><style>.buy-slot-top{display:block!important}</style></noscript>
 <a class="skip" href="#contenido">Ir al contenido</a>
-<header class="hero"><div class="wrap"><a class="brand" href="#"><span>M</span>Maripaz</a><div class="hero-grid" id="contenido"><div><h1>¡Hola! Gracias por hacer el plan <span class="hl">conmigo</span></h1><p class="lead">Si lo hiciste junto a tu hijo o tu hija, gracias por regalarle ese ratito con la Palabra de Dios.</p></div><figure class="vid"><video controls playsinline preload="none" poster="assets/poster-960.jpg" width="960" height="540" aria-label="Mensaje de Maripaz"><source src="assets/maripaz-mensaje.mp4" type="video/mp4"><track kind="captions" src="assets/maripaz-mensaje.vtt" srclang="es" label="Español">Tu navegador no puede reproducir este video.</video><figcaption><span class="chip">1 min</span><span class="chip">Con subtítulos</span><span>Un mensaje de Maripaz para ti</span></figcaption></figure></div></div></header>
+<header class="hero"><div class="wrap"><a class="brand" href="#"><span>M</span>Maripaz</a><div class="hero-grid" id="contenido"><div><h1>¡Hola! Gracias por hacer el plan <span class="hl">conmigo</span></h1><p class="lead">Gracias por acompañar a Maripaz en este plan. Si lo viste con tu hijo o tu hija, gracias por regalarle ese ratito con la Palabra de Dios.</p></div><figure class="vid"><video controls playsinline preload="none" poster="assets/poster-960.jpg" width="960" height="540" aria-label="Mensaje de Maripaz"><source src="assets/maripaz-mensaje.mp4" type="video/mp4"><track kind="captions" src="assets/maripaz-mensaje.vtt" srclang="es" label="Español">Tu navegador no puede reproducir este video.</video><figcaption><span class="chip">1 min</span><span class="chip">Con subtítulos</span><span>Un mensaje de Maripaz para ti</span></figcaption></figure></div></div></header>
 <main>
-<section class="book" aria-labelledby="libro"><div class="wrap book-grid"><div class="cover"><span class="badge">Basada en hechos reales</span><picture><source type="image/webp" srcset="assets/portada-360.webp 360w, assets/portada-720.webp 720w" sizes="(min-width:860px) 340px, 70vw"><img src="assets/portada-720.jpg" width="720" height="1079" loading="lazy" decoding="async" alt="Portada del libro cristiano de Navidad para niñas «Maripaz y la Navidad que casi desaparece»: una niña con gorro navideño sostiene unas luces frente a un árbol de Navidad, sobre fondo rojo."></picture></div><div><span class="sticker s-red">Y también escribo</span><h2 id="libro">Maripaz y la Navidad que casi desaparece</h2><p class="kw">Una historia inspiradora para niñas de 8 a 12 años, basada en hechos reales.</p><p>Maripaz tenía el plan perfecto: hornear galletas para el desayuno familiar, preparar cartas sorpresa para cada ser querido y volver a pasear por Celebration. Pero la mañana del 25 de diciembre, un imprevisto que nadie esperaba amenaza con dejarla lejos de su familia.</p><p class="q">¿Podrá recordar lo que su mamá le enseñó cuando tuvo miedo?</p><div class="pts"><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M12 7v6M9 10h6"/></svg></span><div><strong>Novela cristiana para niñas</strong><small>Contada en primera persona por Maripaz y basada en hechos reales.</small></div></div><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><div><strong>Una protagonista valiente y una fe natural, sin sermones</strong><small>Maripaz se emociona, se asusta, se enoja y vuelve a confiar.</small></div></div><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span><div><strong>Con humor de familia</strong><small>Una cuchara de cereal que sale volando y un susto con un chihuahua color chocolate.</small></div></div><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg></span><div><strong>Con ilustraciones al inicio de cada capítulo</strong><small>En la tapa blanda están en blanco y negro; en Kindle, las mismas ilustraciones están a color.</small></div></div><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M12 3v4M8 4v2M16 4v2"/></svg></span><div><strong>Al final, la receta de las galletas de Maripaz</strong><small>Para hornear en familia.</small></div></div></div><div class="buy" role="group" aria-label="Ver el libro en Amazon"><a class="btn btn-1" href="https://www.amazon.com/dp/B0HVMV5YC2" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span class="t">Tapa blanda<small>Libro impreso · Ver en Amazon</small></span></a><a class="btn btn-2" href="https://www.amazon.com/dp/B0HTKRJH5P" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M9 18h6"/></svg><span class="t">Kindle<small>Libro digital · Ver en Amazon</small></span></a></div><p class="note illu">Tapa blanda: ilustraciones de capítulo en blanco y negro. Kindle: las mismas ilustraciones, a color.</p><p class="note">Los botones abren Amazon.com (Estados Unidos) en una pestaña nueva.</p></div></div></section><section class="more" aria-labelledby="mas"><div class="wrap"><span class="sticker s-white">Más de Maripaz</span><h2 id="mas">Sigamos aprendiendo juntos</h2><p class="sub">En mi canal hay mucho más contenido cristiano y divertido para niños: una manera alegre de aprender de la Palabra de Dios en familia.</p><div class="tiles"><a class="tile t-yt" href="https://www.youtube.com/@maripazbeck?sub_confirmation=1" target="_blank" rel="noopener"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><strong>Ver mis videos en YouTube</strong><small>Suscríbete al canal Maripaz para no perderte los nuevos.</small></a><a class="tile t-ig" href="https://www.instagram.com/maripazbeck.es/" target="_blank" rel="noopener"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span><strong>Seguirme en Instagram</strong><small>Para estar al día con todo lo que sigo subiendo.</small></a><a class="tile t-fb" href="https://www.facebook.com/maripazbeck.es" target="_blank" rel="noopener"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1.3 1.4-1.3H17V2.3c-.5-.1-1.6-.2-2.6-.2-2.6 0-4.4 1.6-4.4 4.4v2H7.3v3.3H10V22h4v-10.2h2.8l.4-3.3z"/></svg></span><strong>Seguirme en Facebook</strong><small>Para que mamá y papá vean las novedades.</small></a></div></div></section><section class="why" aria-labelledby="porque"><div class="wrap"><span class="sticker s-yellow">Para mamá y papá</span><h2 id="porque">Por qué puede gustarle a tu hija</h2><div class="why-grid"><article class="w w0"><h3>Abre conversaciones en casa</h3><p>Sobre los miedos, la gratitud y la confianza en Dios.</p></article><article class="w w1"><h3>Tu hija se ve en Maripaz</h3><p>Una niña auténtica que siente miedo y aprende que la valentía también nace de la fe.</p></article><article class="w w2"><h3>Para leer juntos en Navidad</h3><p>Una novela cristiana sobre familia, gratitud y esperanza, o para leer en voz alta con los más pequeños de casa.</p></article></div></div></section><section class="faq" aria-labelledby="preg"><div class="wrap narrow"><span class="sticker s-white">Preguntas de mamás</span><h2 id="preg">Antes de elegir</h2><details><summary>¿Para qué edad es?</summary><p>Para niñas de 8 a 12 años que ya leen solas. También funciona en voz alta, para leerlo con los más pequeños de casa.</p></details><details><summary>¿Cómo aparece la fe en la historia?</summary><p>De forma natural, dentro de una aventura con humor, sorpresas y emociones reales. Ayuda a hablar en casa sobre los miedos, la gratitud y la confianza en Dios.</p></details><details><summary>¿Tapa blanda o Kindle?</summary><p>La tapa blanda es el libro impreso, con las ilustraciones de capítulo en blanco y negro. La versión Kindle es digital y trae las mismas ilustraciones, a color; se puede leer en la app gratuita de Kindle en el celular o la tableta.</p></details><details><summary>¿Dónde se consigue?</summary><p>Los botones abren las fichas del libro en Amazon.com (Estados Unidos). Amazon muestra ahí las opciones disponibles para tu país.</p></details></div></section><section class="closing"><div class="wrap narrow"><blockquote>«No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo; siempre te ayudaré».<cite>Isaías 41:10 (RVR1960)</cite></blockquote><p>Que tengas un excelente día, o tarde, o noche. No olvides conectarte conmigo a través de mis videos, y con Dios en oración. ¡Bye, bye!</p></div></section>
+<section class="book" aria-labelledby="libro"><div class="wrap book-grid"><div class="cover"><span class="badge">Basada en hechos reales</span><picture><source type="image/webp" srcset="assets/portada-360.webp 360w, assets/portada-720.webp 720w" sizes="(min-width:860px) 340px, 70vw"><img src="assets/portada-720.jpg" width="720" height="1079" loading="lazy" decoding="async" alt="Portada del libro cristiano de Navidad para niñas «Maripaz y la Navidad que casi desaparece»: una niña con gorro navideño sostiene unas luces frente a un árbol de Navidad, sobre fondo rojo."></picture></div><div><span class="sticker s-red">Y también escribo</span><h2 id="libro">Maripaz y la Navidad que casi desaparece</h2><p class="kw gift">Un libro cristiano de Navidad para niñas de 8 a 12 años</p><p>Maripaz tenía el plan perfecto: hornear galletas para el desayuno familiar, preparar cartas sorpresa para cada ser querido y volver a pasear por Celebration. Pero la mañana del 25 de diciembre, un imprevisto que nadie esperaba amenaza con dejarla lejos de su familia.</p><p class="q">¿Podrá recordar lo que su mamá le enseñó cuando tuvo miedo?</p>
+<div class="buy-slot buy-slot-top"><div class="buy" role="group" aria-label="Ver el libro en Amazon"><a class="btn btn-1" data-buy="pb" href="https://www.amazon.com/dp/B0HVMV5YC2" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span class="t">Tapa blanda<small>Libro impreso · Ver en Amazon</small></span></a><a class="btn btn-2" data-buy="kd" href="https://www.amazon.com/dp/B0HTKRJH5P" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M9 18h6"/></svg><span class="t">Kindle<small>Libro digital · Ver en Amazon</small></span></a></div><p class="note illu">Tapa blanda: ilustraciones de capítulo en blanco y negro. Kindle: las mismas ilustraciones, a color.</p><p class="note" data-note="store">Los botones abren Amazon.com (Estados Unidos) en una pestaña nueva.</p></div><div class="pts"><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2z"/><path d="M12 7v6M9 10h6"/></svg></span><div><strong>Novela cristiana para niñas</strong><small>Contada en primera persona por Maripaz.</small></div></div><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><div><strong>Una protagonista valiente y una fe natural, sin sermones</strong><small>Maripaz se emociona, se asusta, se enoja y vuelve a confiar.</small></div></div><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span><div><strong>Con humor de familia</strong><small>Una cuchara de cereal que sale volando y un susto con un chihuahua color chocolate.</small></div></div><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg></span><div><strong>Con ilustraciones al inicio de cada capítulo</strong><small>En la tapa blanda están en blanco y negro; en Kindle, las mismas ilustraciones están a color.</small></div></div><div class="pt"><span class="pt-n"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M12 3v4M8 4v2M16 4v2"/></svg></span><div><strong>Al final, la receta de las galletas de Maripaz</strong><small>Para hornear en familia.</small></div></div></div><div class="buy-slot buy-slot-bottom"><div class="buy" role="group" aria-label="Ver el libro en Amazon"><a class="btn btn-1" data-buy="pb" href="https://www.amazon.com/dp/B0HVMV5YC2" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg><span class="t">Tapa blanda<small>Libro impreso · Ver en Amazon</small></span></a><a class="btn btn-2" data-buy="kd" href="https://www.amazon.com/dp/B0HTKRJH5P" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M9 18h6"/></svg><span class="t">Kindle<small>Libro digital · Ver en Amazon</small></span></a></div><p class="note illu">Tapa blanda: ilustraciones de capítulo en blanco y negro. Kindle: las mismas ilustraciones, a color.</p><p class="note" data-note="store">Los botones abren Amazon.com (Estados Unidos) en una pestaña nueva.</p></div></div></div></section><section class="more" aria-labelledby="mas"><div class="wrap"><span class="sticker s-white">Más de Maripaz</span><h2 id="mas">Sigamos aprendiendo juntos</h2><p class="sub">En mi canal hay mucho más contenido cristiano y divertido para niños: una manera alegre de aprender de la Palabra de Dios en familia.</p><div class="tiles"><a class="tile t-yt" data-track="youtube" href="https://www.youtube.com/@maripazbeck?sub_confirmation=1" target="_blank" rel="noopener"><span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span><strong>Ver mis videos en YouTube</strong><small>Suscríbete al canal Maripaz para no perderte los nuevos.</small></a><a class="tile t-ig" data-track="instagram" href="https://www.instagram.com/maripazbeck.es/" target="_blank" rel="noopener"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></span><strong>Seguirme en Instagram</strong><small>Para estar al día con todo lo que sigo subiendo.</small></a><a class="tile t-fb" data-track="facebook" href="https://www.facebook.com/maripazbeck.es" target="_blank" rel="noopener"><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8.5V6.8c0-.8.5-1.3 1.4-1.3H17V2.3c-.5-.1-1.6-.2-2.6-.2-2.6 0-4.4 1.6-4.4 4.4v2H7.3v3.3H10V22h4v-10.2h2.8l.4-3.3z"/></svg></span><strong>Seguirme en Facebook</strong><small>Para que mamá y papá vean las novedades.</small></a></div></div></section><section class="why" aria-labelledby="porque"><div class="wrap"><span class="sticker s-yellow">Para mamá y papá</span><h2 id="porque">Por qué puede gustarle a tu hija</h2><div class="why-grid"><article class="w w0"><h3>Abre conversaciones en casa</h3><p>Sobre los miedos, la gratitud y la confianza en Dios.</p></article><article class="w w1"><h3>Tu hija se ve en Maripaz</h3><p>Una niña auténtica que se emociona, se asusta y vuelve a confiar.</p></article><article class="w w2"><h3>Para leer juntos en Navidad</h3><p>Una novela cristiana sobre familia, gratitud y esperanza, o para leer en voz alta con los más pequeños de casa.</p></article></div></div></section><section class="faq" aria-labelledby="preg"><div class="wrap narrow"><span class="sticker s-white">Preguntas de mamás</span><h2 id="preg">Antes de elegir</h2><details><summary>¿Para qué edad es?</summary><p>Para niñas de 8 a 12 años que ya leen solas. También funciona en voz alta, para leerlo con los más pequeños de casa.</p></details><details><summary>¿Cómo aparece la fe en la historia?</summary><p>De forma natural, dentro de una aventura con humor, sorpresas y emociones reales. Ayuda a hablar en casa sobre los miedos, la gratitud y la confianza en Dios.</p></details><details><summary>¿Tapa blanda o Kindle?</summary><p>La tapa blanda es el libro impreso, con las ilustraciones de capítulo en blanco y negro. La versión Kindle es digital y trae las mismas ilustraciones, a color; se puede leer en la app gratuita de Kindle en el celular o la tableta.</p></details><details><summary>¿Dónde se consigue?</summary><p data-note="faq">Los botones abren las fichas del libro en Amazon. Amazon muestra ahí las opciones disponibles para tu país.</p></details></div></section><section class="closing"><div class="wrap narrow"><blockquote>«No temas, porque yo estoy contigo; no desmayes, porque yo soy tu Dios que te esfuerzo; siempre te ayudaré».<cite>Isaías 41:10 (RVR1960)</cite></blockquote><p>Que tengas un excelente día, o tarde, o noche. No olvides conectarte conmigo a través de mis videos, y con Dios en oración. ¡Bye, bye!</p></div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 Maripaz Becerra</span><nav aria-label="Redes de Maripaz"><a href="https://www.youtube.com/@maripazbeck?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/maripazbeck.es/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/maripazbeck.es" target="_blank" rel="noopener">Facebook</a><a href="mailto:graciaiglesiacristiana@gmail.com">Escríbenos</a></nav></div></footer>
+<script>
+(function(){
+  // Configuración: países sin tienda con tapa blanda. kindleOnlyLatam=true deja solo Kindle.
+  var CFG = { kindleOnlyLatam: false };
+  var PB = 'B0HVMV5YC2', KD = 'B0HTKRJH5P';
+  // Tiendas donde se verificó el libro (16 dic 2026)
+  var STORES = {
+    ES:{d:'es', pb:1, kd:1, n:'Amazon.es (España)'},
+    US:{d:'com', pb:1, kd:1, n:'Amazon.com (Estados Unidos)'},
+    GB:{d:'co.uk', pb:1, kd:1, n:'Amazon.co.uk (Reino Unido)'},
+    DE:{d:'de', pb:1, kd:1, n:'Amazon.de (Alemania)'},
+    FR:{d:'fr', pb:1, kd:1, n:'Amazon.fr (Francia)'},
+    IT:{d:'it', pb:1, kd:1, n:'Amazon.it (Italia)'},
+    NL:{d:'nl', pb:1, kd:1, n:'Amazon.nl (Países Bajos)'},
+    AU:{d:'com.au', pb:1, kd:1, n:'Amazon.com.au (Australia)'},
+    CA:{d:'ca', pb:1, kd:1, n:'Amazon.ca (Canadá)'},
+    MX:{d:'com.mx', pb:0, kd:1, n:'Amazon.com.mx (México)'},
+    BR:{d:'com.br', pb:0, kd:1, n:'Amazon.com.br (Brasil)'}
+  };
+  var state = { country: 'ZZ', group: 'us', store: 'com' };
+  function apply(cc){
+    cc = (cc || '').toUpperCase();
+    state.country = /^[A-Z]{2}$/.test(cc) ? cc : 'ZZ';
+    var s = STORES[state.country];
+    var buys = document.querySelectorAll('.buy');
+    var pbUrl, kdUrl, storeNote, faq, kdFirst = false, ship = '';
+    if (s && s.pb && s.kd) {
+      state.group = state.country === 'ES' ? 'es' : (state.country === 'US' ? 'us' : 'store');
+      state.store = s.d;
+      pbUrl = 'https://www.amazon.' + s.d + '/dp/' + PB;
+      kdUrl = 'https://www.amazon.' + s.d + '/dp/' + KD;
+      storeNote = 'Los botones abren ' + s.n + ' en una pestaña nueva.';
+      faq = 'Los botones abren las fichas del libro en ' + s.n + '. Amazon muestra ahí las opciones disponibles para tu país.';
+    } else if (s && s.kd) { // México, Brasil: Kindle en su tienda; tapa blanda no está ahí
+      state.group = 'store-kd'; state.store = s.d;
+      pbUrl = 'https://www.amazon.com/dp/' + PB;
+      kdUrl = 'https://www.amazon.' + s.d + '/dp/' + KD;
+      kdFirst = true;
+      ship = 'La tapa blanda se envía desde Amazon.com; revisa en Amazon si llega a tu país.';
+      storeNote = 'El botón de Kindle abre ' + s.n + '; el de tapa blanda, Amazon.com.';
+      faq = 'El botón de Kindle abre ' + s.n + '. La tapa blanda no está en esa tienda; su botón abre Amazon.com.';
+    } else if (state.country !== 'ZZ') { // Ecuador y resto sin tienda con el libro
+      state.group = 'latam'; state.store = 'com';
+      pbUrl = 'https://www.amazon.com/dp/' + PB;
+      kdUrl = 'https://www.amazon.com/dp/' + KD;
+      kdFirst = true;
+      ship = 'La tapa blanda se envía desde Amazon.com; revisa en Amazon si llega a tu país.';
+      storeNote = 'Los botones abren Amazon.com en una pestaña nueva.';
+      faq = 'Los botones abren las fichas del libro en Amazon.com. La tapa blanda se envía desde Amazon.com; revisa allí si llega a tu país.';
+    } else { // país desconocido: se deja como está (Amazon.com)
+      pbUrl = 'https://www.amazon.com/dp/' + PB;
+      kdUrl = 'https://www.amazon.com/dp/' + KD;
+      storeNote = 'Los botones abren Amazon.com (Estados Unidos) en una pestaña nueva.';
+      faq = 'Los botones abren las fichas del libro en Amazon.com. Amazon muestra ahí las opciones disponibles para tu país.';
+    }
+    buys.forEach(function(b){
+      b.querySelector('[data-buy=pb]').href = pbUrl;
+      b.querySelector('[data-buy=kd]').href = kdUrl;
+      b.classList.toggle('kd-first', kdFirst);
+      b.classList.toggle('kindle-only', kdFirst && CFG.kindleOnlyLatam);
+      var old = b.parentNode.querySelector('.note.ship');
+      if (old) old.remove();
+      if (ship && !(CFG.kindleOnlyLatam)) {
+        var p = document.createElement('p'); p.className = 'note ship'; p.textContent = ship;
+        var anchor = b.parentNode.querySelector('.note.illu');
+        b.parentNode.insertBefore(p, anchor);
+      }
+    });
+    document.querySelectorAll('[data-note=store]').forEach(function(n){ n.textContent = storeNote; });
+    document.querySelectorAll('[data-note=faq]').forEach(function(n){ n.textContent = faq; });
+    document.documentElement.classList.add('geo-ready');
+  }
+  var forced = new URLSearchParams(location.search).get('pais');
+  function fallback(){
+    try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+      if (tz === 'Europe/Madrid') return 'ES';
+      if (/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Detroit|Boise|Anchorage)/.test(tz)) return 'US';
+      if (/^America\//.test(tz)) return 'EC';
+    } catch(e){}
+    return '';
+  }
+  setTimeout(function(){ if (!document.documentElement.classList.contains('geo-ready')) apply(''); }, 3000);
+  if (forced) { apply(forced); }
+  else {
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var to = setTimeout(function(){ if (ctrl) ctrl.abort(); }, 2500);
+    fetch('https://api.country.is/', ctrl ? {signal: ctrl.signal} : {})
+      .then(function(r){ return r.json(); })
+      .then(function(j){ clearTimeout(to); apply(j && j.country); })
+      .catch(function(){ clearTimeout(to); apply(fallback()); });
+  }
+  // Conteo anónimo de clics: solo botón y país, sin datos personales ni cookies.
+  var DB = 'https://checklist-maripaz-default-rtdb.firebaseio.com/landing-clicks.json';
+  function track(btn){
+    try {
+      var body = JSON.stringify({ b: btn, c: state.country, g: state.group, t: { '.sv': 'timestamp' } });
+      fetch(DB, { method: 'POST', body: body, keepalive: true, headers: { 'Content-Type': 'application/json' } }).catch(function(){});
+    } catch(e){}
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[data-buy],a[data-track]');
+    if (!a) return;
+    var btn = a.getAttribute('data-track') || (a.getAttribute('data-buy') === 'pb' ? 'tapa-blanda' : 'kindle');
+    track(btn);
+  }, true);
+})();
+</script>
 </body>
 </html>

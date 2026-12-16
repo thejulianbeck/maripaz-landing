@@ -1,0 +1,18 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "maripaz": {
+      ".read": true,
+      ".write": true
+    },
+    "landing-clicks": {
+      ".read": false,
+      ".write": false,
+      "$id": {
+        ".write": "!data.exists() && newData.exists()",
+        ".validate": "newData.hasChildren(['b','c','t']) && newData.child('b').isString() && newData.child('b').val().matches(/^(tapa-blanda|kindle|youtube|instagram|facebook)$/) && newData.child('c').isString() && newData.child('c').val().matches(/^[A-Z]{2}$/) && (!newData.child('g').exists() || (newData.child('g').isString() && newData.child('g').val().matches(/^(es|us|store|store-kd|latam)$/))) && newData.child('t').isNumber() && newData.child('t').val() <= now + 300000"
+      }
+    }
+  }
+}

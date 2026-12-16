@@ -1,4 +1,7 @@
 {
+  "database": {
+    "rules": "database.rules.json"
+  },
   "hosting": {
     "site": "maripaz",
     "public": ".",
@@ -6,6 +9,7 @@
       "firebase.json",
       "**/.*",
       "README.md",
+      "database.rules.json",
       "b/**",
       "c/**",
       "a/**",
